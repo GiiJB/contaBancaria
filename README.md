@@ -1,23 +1,46 @@
-# Sistema-Bancario-Java
- Esse projeto foi desenvolvido para sintetizar conhecimentos de como instanciar objetos, criar constructor e encapsular atributos para trazer maior segurança ao sistema.
+# Sistema Bancário em Java
 
- O sistema pode ser utilizado via terminal, no momento ele funcina através de instâncias e solicitações dos métodos na main. Porém, a ideia é posteriormente tornar o sistema interativo para que o usuário possa criar a conta e fazer movimentações via terminal.
+Projeto desenvolvido com o objetivo de aplicar conceitos fundamentais de Programação Orientada a Objetos (POO) utilizando Java.
 
- # Sistema simples de Conta Bancária em Java.
+A aplicação simula operações básicas de uma conta bancária, utilizando conceitos como criação de objetos, construtores, encapsulamento e organização de responsabilidades entre classes.
 
-Este projeto em Java implementa um sistema simples de conta bancária para praticar conceitos de Programação Orientada a Objetos (POO), como **instanciação de objetos, construtores e encapsulamento**.
+## Funcionamento atual
+
+O sistema é executado via terminal e permite realizar operações utilizando instâncias da classe `ContaBancaria`.
+
+Atualmente, a aplicação é inicializada pela classe principal (`App.java`), com operações definidas para demonstrar o funcionamento da conta.
+
+Como evolução futura, o projeto pretende receber entradas do usuário pelo terminal, permitindo criação de contas e movimentações de forma interativa.
+
+## Tecnologias utilizadas
+
+- Java JDK 17+
+
+## Conceitos praticados
+
+- Programação Orientada a Objetos (POO)
+- Classes e objetos
+- Construtores
+- Encapsulamento
+- Métodos
+- Organização de código
 
 ## Pré-requisitos
+
 - Java JDK 17 ou superior instalado
 
 ## Como executar
-Compile os arquivos e execute a classe principal:
+
+Compile os arquivos:
+
 ```bash
 javac App.java ContaBancaria.java
+```
+Execute: 
+```bash
 java App
 ```
-## Exemplo de Saída
-```
+## Exemplo de Saída:
 Conta aberta com sucesso!
 
 Titular: Giovanna
@@ -36,7 +59,3 @@ Conta encerrada.
 Titular: Giovanna
 Saldo: 90.00
 Estado da conta: Conta fechada.
-```
-
-## Ideias futuras
-- Posteriormente tornar o sistema interativo para que o usuário possa criar a conta e fazer movimentações via terminal.
