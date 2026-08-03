@@ -1,4 +1,4 @@
-# Conta Bancária
+# Sistema-Bancario-Java
  Esse projeto foi desenvolvido para sintetizar conhecimentos de como instanciar objetos, criar constructor e encapsular atributos para trazer maior segurança ao sistema.
 
  O sistema pode ser utilizado via terminal, no momento ele funcina através de instâncias e solicitações dos métodos na main. Porém, a ideia é posteriormente tornar o sistema interativo para que o usuário possa criar a conta e fazer movimentações via terminal.
